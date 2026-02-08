@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Zenny 👋
 
-<!--
-**zenny-kim/zenny-kim** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Junior Web Developer
 
-Here are some ideas to get you started:
+- Java / Spring Boot
+- React
+- Oracle DB
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently
+
+- DDIT 팀 프로젝트 PMS **Tudio** 완료
+- CRUD 기반 개인 프로젝트 진행 중
+
+## Portfolio
+
+- Notion Portfolio: (https://www.notion.so/30071ede194180c78690f08d9dc580ff?source=copy_link)
+
+## Contact
+
+- GitHub: https://github.com/zenny-kim
